@@ -36,4 +36,4 @@
 - Разные токены имеют разную делимость
 - Большинство контрактов работают только с wei
 
-[◀️ Назад к оглавлению](https://github.com/blockSherlock2/BlockUnlock/wiki/Основная-информация)
+[◀️ Назад к оглавлению](https://github.com/blockSherlock2/BlockUnlock/wiki/home)
