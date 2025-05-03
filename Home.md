@@ -67,4 +67,4 @@
 2. [🔑 Установить ключ спонсора](https://github.com/blockSherlock2/BlockUnlock/wiki/Установка-приватного-ключа-спонсора)
 3. [💸 Настроить адрес вывода](https://github.com/blockSherlock2/BlockUnlock/wiki/Установка-адреса-вывода)
 
-[◀️ Назад к оглавлению](https://github.com/blockSherlock2/BlockUnlock/wiki/Основная-информация)
+[◀️ Назад к оглавлению](https://github.com/blockSherlock2/BlockUnlock/wiki/home)
